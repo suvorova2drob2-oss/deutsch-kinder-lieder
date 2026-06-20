@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deutsch für Kinder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Главный экран -->
+    <div id="hub" class="view">
+      <div class="menu-title">
+        <h1>Deutsch für Kinder</h1>
+        <p>7 Lektionen · Unterricht + 3 Teile</p>
+      </div>
+      <div class="hub-cards">
+        <button id="hub-unterricht" class="hub-card hub-card-unterricht">
+          <span class="hub-card-icon">📖</span>
+          <span class="hub-card-label">Unterricht</span>
+          <span class="hub-card-sub">7 Lektionen</span>
+        </button>
+        <button id="hub-lieder" class="hub-card hub-card-lieder">
+          <span class="hub-card-icon">🎵</span>
+          <span class="hub-card-label">Lieder</span>
+          <span class="hub-card-sub">2 Stufen</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Выбор уровня песен -->
+    <div id="lieder-hub" class="view hidden">
+      <div class="submenu-header">
+        <button class="back-btn" data-back="hub">← Zurück</button>
+        <h2>Lieder</h2>
+      </div>
+      <div class="hub-cards">
+        <button id="lieder-level-1" class="hub-card hub-card-lieder">
+          <span class="hub-card-icon">🎵</span>
+          <span class="hub-card-label">Lieder</span>
+          <span class="hub-card-sub">Stufe 1 · 20 Lieder</span>
+        </button>
+        <button id="lieder-level-2" class="hub-card hub-card-lieder2">
+          <span class="hub-card-icon">🎶</span>
+          <span class="hub-card-label">Lieder 2</span>
+          <span class="hub-card-sub">Stufe 2 · 15 Lieder</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Меню уроков -->
+    <div id="unterricht-menu" class="view hidden">
+      <div class="submenu-header">
+        <button class="back-btn" data-back="hub">← Zurück</button>
+        <h2>Unterricht</h2>
+      </div>
+      <div id="lesson-grid" class="lesson-grid"></div>
+      <button id="start-all" class="start-all-btn">▶ Alle Lektionen starten</button>
+    </div>
+
+    <!-- Презентация урока (как PowerPoint) -->
+    <div id="presentation" class="hidden">
+      <div id="slide-area" class="slide-area"></div>
+      <div class="controls">
+        <div class="controls-group">
+          <button id="btn-menu" class="ctrl-btn">☰ Menü</button>
+          <button id="btn-fullscreen" class="ctrl-btn">⛶ Vollbild</button>
+        </div>
+        <div id="slide-counter" class="slide-counter"></div>
+        <div class="controls-group">
+          <button id="btn-prev" class="ctrl-btn nav">‹</button>
+          <button id="btn-next" class="ctrl-btn nav">›</button>
+        </div>
+      </div>
+      <div id="progress-bar" class="progress-bar" style="width: 0%"></div>
+    </div>
+
+    <!-- Меню песен — Stufe 1 -->
+    <div id="lieder-menu" class="view hidden">
+      <div class="submenu-header">
+        <button class="back-btn" data-back="liederHub">← Zurück</button>
+        <h2>Lieder</h2>
+      </div>
+      <div id="lieder-grid" class="lieder-grid"></div>
+    </div>
+
+    <!-- Меню песен — Stufe 2 -->
+    <div id="lieder2-menu" class="view hidden">
+      <div class="submenu-header">
+        <button class="back-btn" data-back="liederHub">← Zurück</button>
+        <h2>Lieder 2</h2>
+      </div>
+      <div id="lieder2-grid" class="lieder-grid"></div>
+    </div>
+
+    <!-- Контент песни с вкладками -->
+    <div id="content-view" class="view hidden">
+      <nav id="tab-nav" class="tab-nav"></nav>
+      <div id="content-header" class="content-header"></div>
+      <main id="tab-content" class="tab-content"></main>
+    </div>
+
+    <script src="slides.js"></script>
+    <script src="lieder.js"></script>
+    <script src="lieder2.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

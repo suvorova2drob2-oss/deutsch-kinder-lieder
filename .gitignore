@@ -1,0 +1,8 @@
+# Temporäre Transkriptionsdateien
+_*-lyrics.json
+_tmp_*/
+__pycache__/
+*.pyc
+
+# Cursor / IDE
+.cursor/
